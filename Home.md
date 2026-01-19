@@ -2,7 +2,8 @@
 
 Welcome to the official documentation hub for **Nest by Hawx**.
 
-This wiki provides a centralized reference for the project’s architecture, features, user flows, and API design. It is intended for developers, contributors, and stakeholders working on or reviewing the Nest platform.
+This wiki provides a centralized reference for the project’s architecture, features, user flows, API design, and development process.  
+It is intended for developers, contributors, and stakeholders working on or reviewing the Nest platform.
 
 ---
 
@@ -36,11 +37,41 @@ This wiki provides a centralized reference for the project’s architecture, fea
 
 ---
 
+### 🗂️ Project Management
+- **Scrum Board / Kanban Board**  
+  The official project board used to track epics, user stories, and development tasks throughout the lifecycle of the Nest application.  
+  → [Scrum Board](https://github.com/users/AlexJc23/projects/5/views/1)
+
+---
+
+## Development Process
+
+Nest follows an agile-inspired workflow using:
+- Epics to group large feature areas
+- User Stories to describe user-facing functionality
+- Tasks to track implementation details
+
+Work is tracked and prioritized through the Scrum Board, allowing clear visibility into:
+- Current development progress
+- Upcoming features
+- Completed functionality
+
+---
+
 ## About Nest
 
-Nest is an internal, work-focused social platform built for Hawx Pest Control.  
-It emphasizes professional collaboration, role-based access, and scalable backend architecture using FastAPI and AWS.
+Nest is an internal, work-focused social platform built for Hawx Pest Control.
+
+The platform emphasizes:
+- Professional collaboration
+- Role-based access control
+- Company-wide announcements
+- Team and group organization
+- Event management
+- Secure media handling with AWS
+- Scalable backend architecture using FastAPI
 
 ---
 
 _Last updated as the project continues to evolve._
+
