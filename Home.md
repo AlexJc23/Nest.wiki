@@ -39,7 +39,7 @@ It is intended for developers, contributors, and stakeholders working on or revi
 
 ### 🗂️ Project Management
 - **Scrum Board / Kanban Board**  
-  The official project board used to track epics, user stories, and development tasks throughout the lifecycle of the Nest application.  
+  The official project board used to track epics, and development tasks throughout the lifecycle of the Nest application.  
   → [Scrum Board](https://github.com/users/AlexJc23/projects/5/views/1)
 
 ---
