@@ -2,7 +2,7 @@
 
 Welcome to the official documentation hub for **Nest by Hawx**.
 
-This wiki provides a centralized reference for the project’s architecture, features, user flows, API design, and development process.  
+This wiki provides a centralized reference for the project’s architecture, features, user flows, API design, application state, and development process.  
 It is intended for developers, contributors, and stakeholders working on or reviewing the Nest platform.
 
 ---
@@ -30,6 +30,13 @@ It is intended for developers, contributors, and stakeholders working on or revi
 
 ---
 
+### 🧠 Frontend Architecture
+- **Application State**  
+  Documentation of the client-side application state architecture and Redux Toolkit slice structure.  
+  → [Application State](https://github.com/AlexJc23/Nest/wiki/Application-State)
+
+---
+
 ### 🔌 Backend Reference
 - **API Routes**  
   Detailed documentation of available API endpoints, request/response structures, and access rules.  
@@ -39,7 +46,7 @@ It is intended for developers, contributors, and stakeholders working on or revi
 
 ### 🗂️ Project Management
 - **Scrum Board / Kanban Board**  
-  The official project board used to track epics, and development tasks throughout the lifecycle of the Nest application.  
+  The official project board used to track high-level epics and development progress throughout the lifecycle of the Nest application.  
   → [Scrum Board](https://github.com/users/AlexJc23/projects/5/views/1)
 
 ---
@@ -74,4 +81,5 @@ The platform emphasizes:
 ---
 
 _Last updated as the project continues to evolve._
+
 
