@@ -28,6 +28,11 @@ It is intended for developers, contributors, and stakeholders working on or revi
   User-centric scenarios that define how different roles interact with the platform.  
   → [User Stories](https://github.com/AlexJc23/Nest/wiki/User-Stories)
 
+- **Wireframes**  
+  High-level visual layouts defining the v1 product surface, primary screens, user flows, and system states.  
+  These wireframes establish scope and guide both frontend and backend implementation.  
+  → [Wireframes](https://github.com/AlexJc23/Nest/wiki/Wireframes)
+
 ---
 
 ### 🧠 Frontend Architecture
