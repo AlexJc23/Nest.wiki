@@ -55,6 +55,21 @@ It is intended for developers, contributors, and stakeholders working on or revi
   → [Scrum Board](https://github.com/users/AlexJc23/projects/5/views/1)
 
 ---
+### 📐 Planning & Constraints
+- **Non-Goals**  
+  Explicitly defines what is out of scope for v1 to prevent scope creep.  
+  → [Non-Goals](https://github.com/AlexJc23/Nest/wiki/Non-Goals)
+
+- **Permissions Matrix**  
+  Role-based access rules governing actions across the platform.  
+  → [Permissions Matrix](https://github.com/AlexJc23/Nest/wiki/Permissions-Matrix)
+
+- **Data Ownership**  
+  Rules defining content ownership, moderation rights, and cascade behavior.  
+  → [Data Ownership](https://github.com/AlexJc23/Nest/wiki/Data-Ownership)
+
+
+---
 
 ## Development Process
 
